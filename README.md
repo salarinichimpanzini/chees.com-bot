@@ -1,5 +1,7 @@
 # chees.com-bot
-open source chees bot
+open source chees bot. 
+
+The project is in Spanish, sorry! I'm just too lazy to translate it into English.
 
 # Stockfish Bot – Installation Tutorial
 

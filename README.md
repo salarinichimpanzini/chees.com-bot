@@ -42,6 +42,6 @@ You can use Google Chrome or Microsoft Edge.
 3. The extension will automatically connect to the Stockfish Bot.
 4. Everything is ready!
 
-**That's it!** Everything is set up. Enjoy the extension and have fun playing chess!
+**That's it!** Everything is set up. Enjoy the extension!
 
 <img width="2325" height="1017" alt="image" src="https://github.com/user-attachments/assets/a103b827-8c29-48a8-b005-990e3622166b" />
